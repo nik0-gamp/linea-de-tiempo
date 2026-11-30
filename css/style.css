@@ -1,0 +1,86 @@
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{    
+    font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px;
+    width: 500px;
+    
+}
+
+h1{
+    font-size: 100px;
+    margin-right: 100PX;
+}
+.lista{
+    display: flex;
+}
+.fecha{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.estado{
+    border: solid 2px rgb(45, 85, 38);
+    border-radius: 10px;
+    background: rgb(182, 252, 182);
+    color: rgb(45, 85, 38);
+    padding: 5px;
+    width: 40px;
+}
+
+.estadoMal{
+    border: solid 2px rgb(85, 38, 38);
+    border-radius: 10px;
+    background: rgb(252, 182, 182);
+    color: rgb(85, 38, 38);
+    padding: 5px;
+    width: 40px;
+}
+
+.tiempo{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: rgb(89, 95, 95);
+    width: 4px;
+    margin-right: 20px;
+}
+
+.punto{  
+    height: 1px;    
+    border-radius: 100px;
+    border: solid 8px  rgb(102, 187, 102);
+}
+
+.puntoMal{  
+    height: 1px;    
+    border-radius: 100px;
+    border: solid 8px  rgb(187, 102, 102);
+}
+
+.mas{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(215, 243, 250);
+    border-radius: 10px;
+    border: none;
+    color: slategray;
+}
+
+button:hover{
+    background-color: rgb(198, 225, 231);
+}
